@@ -1,0 +1,15 @@
+.body {
+    background-color: rgb(221, 153, 25) !important;
+    width: 50%;
+
+}
+.signup {
+    background-color: orangered !important;
+
+}
+tr{
+    background-color: blue;
+}
+.form {
+    background-color: blue;
+}
